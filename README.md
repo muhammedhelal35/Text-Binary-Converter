@@ -30,7 +30,7 @@ A modern, responsive web application for converting text to binary and vice vers
 
 ## Live Demo
 
-[**Try it live here**](https://)
+[**Try it live here**](https://text-binary-converter-ebon.vercel.app/)
 
 ## Installation & Setup
 
